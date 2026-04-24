@@ -1,0 +1,44 @@
+Assignment 5 Report
+===================
+
+Description of Computers Playing Strategy
+-----------------------------------------
+
+(Describe the strategy your computer player uses. Include a discussion of how
+well it plays, if there are any known weaknesses, and any other relevant
+information.)
+
+The computer player uses a simple defensive strategy. On each turn, it scans the board for any sequence of four identical symbols (X or O) in a row that has an empty fifth position. If such a sequence is found, the computer places the same symbol in the empty position to block the opponent from completing a five-in-a-row.
+If no immediate threat is detected, the computer selects a move at random from the available empty squares and randomly chooses between X and O.
+This makes the computer stronger than a purely random strategy, as it can prevent obvious winning moves by the human player. However, it does not plan ahead or create its own winning opportunities.
+
+Extra Features
+--------------
+
+(Describe all extra features your program has that were not required by the
+assignment; if there are no extra features, then say that.)
+
+The program includes several extra features beyond the minimum requirements:
+The board size is customizable between 6x6 and 9x9, allowing for varied gameplay experiences.
+The user interface is formatted with clear row and column labels, making it easy to read and interact with the board.
+Input is case-insensitive and validated robustly to prevent crashes or undefined behavior.
+The game provides clear prompts and error messages to guide the user when entering moves.
+The program structure is modular, with separate functions and classes for game logic, improving readability and maintainability.
+
+Known Bugs and Limitations
+--------------------------
+
+(If your program is perfect and unlimited, then say so!)
+
+There are no known major bugs in the program. All required features function as expected, including move validation, win detection, and game flow.
+One limitation is that the computer's strategy is relatively simple and does not consider long-term planning. It cannot anticipate future threats beyond immediate moves and may fail to block more complex setups. Additionally, the program operates entirely in the terminal and does not include a graphical user interface.
+
+Acknowledgements of All Help
+----------------------------
+
+(Cite all websites, books, people, etc. that you got help from, including what
+sort of help you got. Each citation should be about 1 to 2 lines long.)
+
+Course lecture notes and examples were used to understand class design, vectors, and general C++ programming concepts.
+The official C++ reference (https://en.cppreference.com) was consulted for syntax and standard library usage.
+No external code was copied or used directly in this assignment. All implementation was written independently.
